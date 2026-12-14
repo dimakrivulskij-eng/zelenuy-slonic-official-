@@ -1,0 +1,64 @@
+html {
+  height: 100%;
+  background: 100                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+body {
+  font-family: 'montserrat', sans-serif;
+  background: url(https://github.com/dimakrivulskij-eng/foto-my/blob/main/5453924952399618387.jpg?raw=true) center / cover no-repeat fixed;
+  min-height: 0vh;
+}
+h1{ color: #1b5403;
+  text-align: center;}
+h2{ color: #c5f5b0;
+  text-align: center;}
+.row {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.row img {
+  width: 150px;
+}
+
+.i2 {
+  border: none;
+  border-radius: 15px;
+  /* Кольорова підсвітка замість темної тіні */
+  box-shadow: 0 0 20px #e84a07; 
+  transition: 0.3s;
+}
+ .i2:hover {
+  box-shadow: 0 0 35px #f74f07, 0 0 15px #f74f07;
+}
+.i4 {
+  border: none;
+  border-radius: 15px;
+  /* Кольорова підсвітка замість темної тіні */
+  box-shadow: 0 0 20px #6e6c6b; 
+  transition: 0.3s;
+}
+ .i4:hover {
+  box-shadow: 0 0 35px #6e6c6b, 0 0 15px #6e6c6b;
+}
+.i1 {
+  border: none;
+  border-radius: 15px;
+  /* Кольорова підсвітка замість темної тіні */
+  box-shadow: 0 0 20px #07c3f7; 
+  transition: 0.3s;
+}
+ .i1:hover {
+  box-shadow: 0 0 35px #07c3f7, 0 0 15px #07c3f7;
+}
+.i3 {
+  border: none;
+  border-radius: 15px;
+  /* Кольорова підсвітка замість темної тіні */
+  box-shadow: 0 0 20px #078a03; 
+  transition: 0.3s;
+}
+ .i3:hover {
+  box-shadow: 0 0 35px #078a03, 0 0 15px #078a03;
+}
